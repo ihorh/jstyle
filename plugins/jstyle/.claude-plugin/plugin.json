@@ -12,6 +12,6 @@
   "supportUrl": "https://github.com/ihorh/jstyle/issues",
   "privacyPolicyUrl": "https://github.com/ihorh/jstyle#privacy",
   "license": "MIT",
-  "keywords": ["writing", "prose", "style", "documentation", "readme"],
+  "keywords": ["writing", "prose", "style-guide", "readability", "documentation", "readme", "technical-writing", "email"],
   "icon": "./icon.png"
 }
