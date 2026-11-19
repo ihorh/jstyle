@@ -29,6 +29,16 @@ The [project README](https://github.com/ihorh/jstyle#readme) has an example
 with and without the skill, how to install and use it, and the benchmark
 behind it.
 
+## Privacy
+
+The plugin itself collects, stores, and sends no data. It is one skill:
+written instructions for how your agent drafts text, with no code, hooks, MCP
+servers, or network connections of its own. For a cold read, the agent may
+give a subagent or a new session only the draft and one line on who it's for.
+That reader runs on the same model provider as the rest of your conversation,
+so your text goes nowhere new. To have the agent ask you first, add a line
+such as "Ask before a cold read." to your instructions file.
+
 ## Disclaimer
 
 jstyle shapes how an agent writes. It doesn't check facts, and it doesn't make
