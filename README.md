@@ -15,7 +15,7 @@
   <a href="#an-example">An Example</a> ·
   <a href="#how-it-writes">How It Writes</a>
   <br>
-  <sub><a href="#disclaimer">Disclaimer</a> · <a href="#license">License</a></sub>
+  <sub><a href="#privacy">Privacy</a> · <a href="#disclaimer">Disclaimer</a> · <a href="#license">License</a></sub>
 </p>
 
 <br>
@@ -307,6 +307,16 @@ The skill also draws on writing and reading research:
 - **Revision as reordering** (Sommers, 1980). Experienced writers treat each
   addition as a change to the whole, which is why the skill rereads one level
   up after an edit.
+
+## Privacy
+
+The plugin itself collects, stores, and sends no data. It is one skill:
+written instructions for how your agent drafts text, with no code, hooks, MCP
+servers, or network connections of its own. For a cold read, the agent may
+give a subagent or a new session only the draft and one line on who it's for.
+That reader runs on the same model provider as the rest of your conversation,
+so your text goes nowhere new. To have the agent ask you first, add a line
+such as "Ask before a cold read." to your instructions file.
 
 ## Disclaimer
 
