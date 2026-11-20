@@ -114,6 +114,25 @@ Some agents and tools see the skill only after it has run once. If yours
 doesn't pick it up, run `/jstyle:write` on its own first, and the skill stays
 in the conversation.
 
+For other agents, such as Codex, Cursor, or Gemini CLI, or to install for
+several at once, use the [skills CLI](https://github.com/vercel-labs/skills).
+It needs Node.js 22.20 or later. Run this from your project folder, and pick
+your agents when it asks. To install for all your projects instead, add `-g`
+to the command.
+
+```
+npx skills add ihorh/jstyle --rename jstyle-write
+```
+
+The skill is called `write` in this repository. `--rename jstyle-write`
+installs it as `jstyle-write` instead, so your agent lists it under that name,
+and it won't overwrite another skill called `write` that you may have. If you
+already installed the plugin in Claude Code, leave Claude Code out of the
+agents you pick, or you'll have the skill twice. To get a newer version later,
+run `npx skills update`, which keeps the new name. We've tested the skill only
+in Claude Code, and [we'd like to hear](#other-languages-and-models) how it
+works in other agents.
+
 Where skills aren't supported, such as a chat app, you can:
 
 - paste [SKILL.md](plugins/jstyle/skills/write/SKILL.md) into the context
