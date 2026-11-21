@@ -13,8 +13,7 @@
   <a href="#using-it">Using It</a> ·
   <a href="#install">Install</a> ·
   <a href="#an-example">An Example</a> ·
-  <a href="#how-it-writes">How It Writes</a> ·
-  <a href="plugins/jstyle/skills/write/SKILL.md">SKILL.md</a>
+  <a href="#how-it-writes">How It Writes</a>
   <br>
   <sub><a href="#privacy">Privacy</a> · <a href="#disclaimer">Disclaimer</a> · <a href="#license">License</a></sub>
 </p>
