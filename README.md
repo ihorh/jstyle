@@ -13,7 +13,8 @@
   <a href="#using-it">Using It</a> ·
   <a href="#install">Install</a> ·
   <a href="#an-example">An Example</a> ·
-  <a href="#how-it-writes">How It Writes</a>
+  <a href="#how-it-writes">How It Writes</a> ·
+  <a href="plugins/jstyle/skills/write/SKILL.md">SKILL.md</a>
   <br>
   <sub><a href="#privacy">Privacy</a> · <a href="#disclaimer">Disclaimer</a> · <a href="#license">License</a></sub>
 </p>
@@ -47,8 +48,11 @@ documents, government papers, or machinery specifications. It's also
 unlikely to suit creative writing.
 
 jstyle is a Claude Code plugin with one skill, `/jstyle:write`, which your
-agent loads automatically when it writes for someone else. The repository also
-holds a benchmark and other supporting material.
+agent loads automatically when it writes for someone else. The skill itself is
+one Markdown file of about 1,800 words,
+[SKILL.md](plugins/jstyle/skills/write/SKILL.md). Read it to see exactly what
+your agent is told. The repository also holds a benchmark and other supporting
+material.
 
 ## Using It
 
