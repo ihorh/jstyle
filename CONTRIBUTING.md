@@ -13,7 +13,8 @@ instead.
   `README.md`, and `icon.png` for a directory listing.
 - `.claude-plugin/marketplace.json` makes this repository a marketplace with
   one plugin.
-- `rules/` holds the punctuation rule file, which isn't part of the plugin.
+- `rules/` holds two rule files, for punctuation and for chat, which aren't
+  part of the plugin.
 - `docs/` holds longer notes, such as how the skill was written for its models.
 - `bench/` is the benchmark: `run.sh`, `tasks/`, the `world/` each session
   starts in, `runs/`, and `reports/`.
@@ -66,6 +67,8 @@ others in the same commit.
 - **The plugin's README** restates parts of the main README's Using It, How It
   Writes, Cold Reads, Privacy, Disclaimer, and License sections. Its License
   section covers only the plugin folder.
+- **The sentence traps** in the skill reappear as short rules in
+  `rules/chat.md`. When a trap changes in one file, check it in the other.
 
 ## Checking Prose
 
