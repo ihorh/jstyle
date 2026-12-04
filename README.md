@@ -372,7 +372,9 @@ Copyright © 2026 Ihor H.
 
 - **MIT** ([LICENSE](LICENSE)) covers the code, the plugin and its skill, the
   rule file, and the benchmark's tasks and world: everything except the
-  documentation listed next.
+  documentation and the logo listed next.
 - **CC BY 4.0** ([LICENSE-DOCS](LICENSE-DOCS)) covers the documentation:
   every file named `README.md`, wherever it sits, and everything in `docs/`
   and `bench/reports/`.
+- **All rights reserved** for the logo: the images in `.github/readme/`, and
+  `plugins/jstyle/icon.png`.

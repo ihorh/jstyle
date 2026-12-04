@@ -103,5 +103,6 @@ benchmark session.
 ## Licenses
 
 A contribution falls under the license of the file it changes. CC BY 4.0
-covers every `README.md` and everything in `docs/` and `bench/reports/`. MIT
-covers the rest. See [License](README.md#license).
+covers every `README.md` and everything in `docs/` and `bench/reports/`. The
+logo is all rights reserved, and MIT covers the rest. See
+[License](README.md#license).
