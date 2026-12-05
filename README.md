@@ -377,4 +377,4 @@ Copyright © 2026 Ihor H.
   every file named `README.md`, wherever it sits, and everything in `docs/`
   and `bench/reports/`.
 - **All rights reserved** for the logo: the images in `.github/readme/`, and
-  `plugins/jstyle/icon.png`.
+  `plugins/jstyle/.claude-plugin/icon.png`.

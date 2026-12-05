@@ -9,8 +9,8 @@ instead.
 ## Layout
 
 - `plugins/jstyle/` is the plugin: `skills/write/SKILL.md` (the skill),
-  `.claude-plugin/plugin.json` (its manifest and version), its own
-  `README.md`, and `icon.png` for a directory listing.
+  `.claude-plugin/plugin.json` (its manifest and version),
+  `.claude-plugin/icon.png` for a directory listing, and its own `README.md`.
 - `.claude-plugin/marketplace.json` makes this repository a marketplace with
   one plugin.
 - `rules/` holds two rule files, for punctuation and for chat, which aren't
