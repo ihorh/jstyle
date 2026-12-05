@@ -55,4 +55,4 @@ Copyright © 2026 Ihor H.
   covers the plugin and its skill.
 - **CC BY 4.0** ([LICENSE-DOCS](https://github.com/ihorh/jstyle/blob/main/LICENSE-DOCS))
   covers this README.
-- **All rights reserved** for the logo, `icon.png`.
+- **All rights reserved** for the logo, which is the plugin's icon.
