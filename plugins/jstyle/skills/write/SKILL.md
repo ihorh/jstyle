@@ -1,6 +1,6 @@
 ---
 name: write
-description: Load before drafting text for a reader outside this conversation, such as a README, documentation, a docstring, release notes, a pitch, an email, or a draft shaped in chat. An opinionated house style that puts correct facts and clear ideas ahead of brevity.
+description: Load before drafting text for a reader outside this conversation, such as documentation, a docstring, release notes, a pitch, an email, or a draft shaped in chat. An opinionated house style that puts correct facts and clear ideas ahead of brevity.
 license: MIT
 ---
 
@@ -49,8 +49,8 @@ An invented sentence reads as smoothly as a checked one, so rereading a draft
 won't catch it. That is why the facts come first.
 
 - **List the facts before any prose,** each with its source: a file and line,
-  a URL, a command you ran with what it printed, or something the person told
-  you.
+  a web page, a command you ran with what it printed, or something the person
+  told you.
 - **Source every claim specific to the subject,** such as its people, its
   numbers, or its history. General knowledge, such as how a standard library
   behaves, needs none.
@@ -157,8 +157,8 @@ read.
   - one of the sentence traps
 - **Add a cold read,** a reading by someone with none of your context, when
   your audience won't share your context and the text gets one shot, as with
-  an email, a README, release notes, or an instruction file. The next section
-  says how.
+  an email, documentation, release notes, or an instruction file. The next
+  section says how.
 - **Stop at your own reread** for text that stays in the chat, or a small local
   edit. A draft shaped in chat that the person will send or publish still gets
   a cold read.

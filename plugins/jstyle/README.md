@@ -4,9 +4,9 @@ An opinionated prose style for your AI agent, so more of what you write gets
 read.
 
 The plugin has one skill, `/jstyle:write`. Your agent loads it when it writes
-for a person outside the conversation, such as documentation, a README, a code
-comment, release notes, or an email, and leaves it off for chat replies. To
-load it yourself, run `/jstyle:write`.
+for a person outside the conversation, such as documentation, a code comment,
+release notes, or an email, and leaves it off for chat replies. To load it
+yourself, run `/jstyle:write`.
 
 The skill asks the agent to:
 
@@ -25,10 +25,6 @@ as "Ask before a cold read." to the instructions it reads at the start of every
 conversation.
 
 The skill has been tested only in English, with Claude models.
-
-The [project README](https://github.com/ihorh/jstyle#readme) has an example
-with and without the skill, how to install and use it, and the benchmark
-behind it.
 
 ## Privacy
 
@@ -55,5 +51,5 @@ Copyright © 2026 Ihor H.
 - **MIT** ([LICENSE](https://github.com/ihorh/jstyle/blob/main/LICENSE))
   covers the plugin and its skill.
 - **CC BY 4.0** ([LICENSE-DOCS](https://github.com/ihorh/jstyle/blob/main/LICENSE-DOCS))
-  covers this README.
+  covers this file.
 - **All rights reserved** for the logo, which is the plugin's icon.

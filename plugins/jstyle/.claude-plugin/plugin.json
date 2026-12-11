@@ -2,12 +2,12 @@
   "name": "jstyle",
   "displayName": "jstyle: an opinionated prose style",
   "description": "An opinionated prose style for agents that write for people: text that leads with what the reader came for and takes one pass to follow.",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "author": {
     "name": "ihorh"
   },
   "homepage": "https://github.com/ihorh/jstyle",
   "license": "MIT",
-  "keywords": ["writing", "prose", "style-guide", "readability", "documentation", "readme", "technical-writing", "email"],
+  "keywords": ["writing", "prose", "style-guide", "readability", "documentation", "technical-writing", "email"],
   "icon": "./.claude-plugin/icon.png"
 }
