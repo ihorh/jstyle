@@ -50,7 +50,7 @@ It isn't for text that answers to a rulebook before a reader, such as legal
 documents, government papers, or machinery specifications. It's also
 unlikely to suit creative writing.
 
-jstyle is a Claude Code plugin with one skill, `/jstyle:write`, which your
+jstyle is a Claude plugin with one skill, `/jstyle:write`, which your
 agent loads automatically when it writes for someone else. The skill itself is
 one Markdown file of about 1,800 words,
 [SKILL.md](plugins/jstyle/skills/write/SKILL.md). Read it to see exactly what
