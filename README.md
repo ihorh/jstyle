@@ -127,7 +127,7 @@ claude plugin marketplace add ihorh/jstyle --sparse .claude-plugin plugins
 claude plugin install jstyle@jstyle
 ```
 
-Some agents and tools see the skill only after it has run once. If yours
+Some Claude tools see the skill only after it has run once. If yours
 doesn't pick it up, run `/jstyle:write` on its own first, and the skill stays
 in the conversation.
 
