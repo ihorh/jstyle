@@ -89,8 +89,17 @@ from scratch.
 
 ## Install
 
-In a Claude Code terminal session, version 2.1.275 or later, run this,
-confirm adding the marketplace, and choose a scope:
+jstyle is in
+[Claude's plugin directory](https://claude.ai/plugins/id/d4046672-bf5c-4dbb-af78-8cc81af70ff0%40anthropic-plugin-directory).
+In the Claude apps and Cowork, open **Customize** > **Plugins**, find jstyle,
+and select **Add**. jstyle then updates on its own, and Claude Code picks it
+up when you next start a session. In Claude Code 2.1.287 or later,
+`/plugin directory jstyle` searches the directory for it, and you can install
+it from the results.
+
+To install it from this repository instead, run this in a Claude Code
+terminal session, version 2.1.275 or later, then confirm adding the
+marketplace and choose a scope:
 
 ```
 /plugin install jstyle --marketplace ihorh/jstyle
@@ -102,7 +111,8 @@ install in one is available in the others on the same computer. [Install
 and manage plugins](https://code.claude.com/docs/en/discover-plugins) in the
 Claude Code docs covers the other ways to install, scopes, and uninstalling.
 
-Updates don't arrive on their own. Claude Code turns auto-update off by
+Installed from this repository, jstyle doesn't update on its own.
+Claude Code turns auto-update off by
 default for marketplaces outside Anthropic's own, and this one is outside. To
 turn it on, run `/plugin`, select `jstyle` on the **Marketplaces** tab, and
 choose **Enable auto-update**. To update once instead, run
@@ -140,7 +150,8 @@ run `npx skills update`, which keeps the new name. We've tested the skill only
 in Claude Code, and [we'd like to hear](#other-languages-and-models) how it
 works in other agents.
 
-Where skills aren't supported, such as a chat app, you can:
+Where skills aren't supported, such as a chat app other than Claude's,
+you can:
 
 - paste [SKILL.md](plugins/jstyle/skills/write/SKILL.md) into the context
   before asking for a draft, or
