@@ -31,7 +31,7 @@ behind it.
 
 ## Privacy
 
-The plugin itself collects, stores, and sends no data. It is one skill:
+The plugin itself doesn't collect, store, or send any data. It is one skill:
 written instructions for how your agent drafts text, with no code, hooks, MCP
 servers, or network connections of its own. For a cold read, the agent may
 give a subagent or a new session only the draft and one line on who it's for.
