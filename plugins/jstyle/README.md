@@ -17,11 +17,12 @@ The skill asks the agent to:
 - avoid sentence patterns that make a reader stop and reparse, and
 - be concise, but never so compressed that the meaning gets lost.
 
-The skill also brings cold reads. The agent may give its text to a subagent
-that gets only the text and one line on who it's for. The subagent lists what
-it had to reread or couldn't follow. A cold read may cost extra tokens and
-time. To have the agent ask you first, add a line such as "Ask before starting
-a subagent." to your instructions file (`CLAUDE.md` in Claude Code).
+The skill also brings cold reads. The agent may give its text to a fresh
+reader, a model that gets only the text and one line on who it's for. That
+reader lists what it had to reread or couldn't follow. A cold read takes extra
+time and adds to your usage. To have the agent ask you first, add a line such
+as "Ask before a cold read." to the instructions it reads at the start of every
+conversation.
 
 The skill has been tested only in English, with Claude models.
 
@@ -32,12 +33,12 @@ behind it.
 ## Privacy
 
 The plugin itself doesn't collect, store, or send any data. It is one skill:
-written instructions for how your agent drafts text, with no code, hooks, MCP
-servers, or network connections of its own. For a cold read, the agent may
-give a subagent or a new session only the draft and one line on who it's for.
-That reader runs on the same model provider as the rest of your conversation,
-so your text goes nowhere new. To have the agent ask you first, add a line
-such as "Ask before a cold read." to your instructions file.
+written instructions for how your agent drafts text, with no code or network
+connections of its own. For a cold read, the agent may give a fresh reader only
+the draft and one line on who it's for. That reader runs on the same model
+provider as the rest of your conversation, so your text goes nowhere new. To
+have the agent ask you first, add a line such as "Ask before a cold read." to
+your instructions.
 
 ## Disclaimer
 
