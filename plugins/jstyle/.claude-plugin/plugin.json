@@ -7,10 +7,6 @@
     "name": "ihorh"
   },
   "homepage": "https://github.com/ihorh/jstyle",
-  "repository": "https://github.com/ihorh/jstyle",
-  "documentationUrl": "https://github.com/ihorh/jstyle#readme",
-  "supportUrl": "https://github.com/ihorh/jstyle/issues",
-  "privacyPolicyUrl": "https://github.com/ihorh/jstyle#privacy",
   "license": "MIT",
   "keywords": ["writing", "prose", "style-guide", "readability", "documentation", "readme", "technical-writing", "email"],
   "icon": "./.claude-plugin/icon.png"
